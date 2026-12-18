@@ -48,18 +48,3 @@ GROQ_MODEL=llama-3.3-70b-versatile
 NEXT_PUBLIC_SITE_URL=http://localhost:3000
 ```
 
-## Deploying to Vercel
-
-1. Push this repository (`kaif-portfolio`) to GitHub.
-2. Import the project in the [Vercel Dashboard](https://vercel.com/new).
-3. Set `NEXT_PUBLIC_SITE_URL` to your deployed domain (and optionally `GITHUB_TOKEN` / `GROQ_API_KEY`).
-4. Deploy — Vercel automatically builds and serves the Next.js App Router bundle.
-
-## Editable / Missing Information Checklist
-
-- **LinkedIn Details**: Because LinkedIn restricts unauthenticated scraping, specific certification issuers/IDs or additional hackathon dates can be added in `data/profile.ts` (`achievements`).
-- **Expected Graduation Year**: Currently listed as `2024 – Present` in `data/profile.ts` (`academicTimeline[0].period`); update when desired.
-- **Static PDF Resume**: Clicking *Download Resume* opens the built-in printable `/resume` route. If you prefer serving a static PDF file directly, place it in `public/Kaif_Sayyad_Resume.pdf` and update `social.resumePath` in `data/profile.ts`.
-=======
-# kaif-portfolio
->>>>>>> bf7b15e09bd1cd3cc78c2bad1599bd9a14268884
