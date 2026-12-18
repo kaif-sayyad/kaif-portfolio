@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+:root {
+  --bg-main: #080909;
+  --bg-secondary: #111212;
+  --bg-surface: #161717;
+  --text-primary: #e8e8e8;
+  --text-secondary: #8a8a8a;
+  --accent: #c4f82a;
+  --border-grid: #262626;
+}
+
+@theme inline {
+  --color-bg-main: var(--bg-main);
+  --color-bg-secondary: var(--bg-secondary);
+  --color-bg-surface: var(--bg-surface);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-accent: var(--accent);
+  --color-border-grid: var(--border-grid);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #080909;
+  color: #e8e8e8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: #080909;
+  color: #e8e8e8;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Subtle scientific coordinate grid background */
+.tech-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(38, 38, 38, 0.42) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(38, 38, 38, 0.42) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.tech-grid-dense {
+  background-image:
+    linear-gradient(to right, rgba(38, 38, 38, 0.5) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(38, 38, 38, 0.5) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Hairline selection highlight */
+::selection {
+  background-color: rgba(196, 248, 42, 0.25);
+  color: #e8e8e8;
+}
+
+/* Accessible focus outline */
+:focus-visible {
+  outline: 1px solid #c4f82a;
+  outline-offset: 2px;
+}
+
+/* Print styles for /resume */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
